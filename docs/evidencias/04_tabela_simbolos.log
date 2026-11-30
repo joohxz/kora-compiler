@@ -1,0 +1,15 @@
+$ ./kc --tabela exemplos/demo.kr
+
+TABELA DE SÍMBOLOS (211 posições por escopo, hash djb2)
++----------------------+---------+--------+-------------+--------------+-------+
+| Nome                 | Tipo    | Escopo | Declaração  | Inicializada | Usada |
++----------------------+---------+--------+-------------+--------------+-------+
+| nome                 | string  | 0      | linha 2     | sim          | sim   |
+| nota                 | double  | 0      | linha 3     | sim          | sim   |
+| aprovado             | bool    | 0      | linha 4     | sim          | sim   |
+| i                    | int     | 1      | linha 10    | sim          | sim   |
+| bonus                | int     | 2      | linha 11    | sim          | sim   |
++----------------------+---------+--------+-------------+--------------+-------+
+Escopo 0 = global; cada bloco { } aumenta o nível em 1.
+
+Análise concluída: nenhum erro encontrado, 0 aviso(s).

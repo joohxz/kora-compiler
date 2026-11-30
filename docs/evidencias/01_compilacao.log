@@ -1,0 +1,14 @@
+$ make clean && make
+rm -rf build kc
+mkdir -p build
+bison -d -Wall -o build/kora.tab.c src/kora.y
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -Wno-unused-function -Wno-sign-compare -Wno-unused-parameter -c -o build/kora.tab.o build/kora.tab.c
+flex -o build/lex.yy.c src/kora.l
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -Wno-unused-function -Wno-sign-compare -Wno-unused-parameter -c -o build/lex.yy.o build/lex.yy.c
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -c -o build/ast.o src/ast.c
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -c -o build/symtab.o src/symtab.c
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -c -o build/semantic.o src/semantic.c
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -c -o build/interp.o src/interp.c
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -c -o build/errors.o src/errors.c
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -c -o build/main.o src/main.c
+gcc -std=c11 -Wall -Wextra -g -Isrc -Ibuild -D_POSIX_C_SOURCE=200809L -o kc build/kora.tab.o build/lex.yy.o build/ast.o build/symtab.o build/semantic.o build/interp.o build/errors.o build/main.o

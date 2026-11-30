@@ -1,0 +1,4 @@
+tests/erros_semanticos/sem_02_declaracao_duplicada.kr:3:5: erro semântico: variável 'nome' já foi declarada neste escopo (linha 2)
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 1], 0 aviso(s).
+[código de saída: 1]

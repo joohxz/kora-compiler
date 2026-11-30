@@ -1,0 +1,6 @@
+tests/erros_lexicos/lex_03_numero_mal_formado.kr:2:20: erro léxico: número mal formado '7.' (faltam dígitos após o ponto)
+tests/erros_lexicos/lex_03_numero_mal_formado.kr:3:5: erro léxico: identificador inválido '2valor' (não pode começar com dígito)
+tests/erros_lexicos/lex_03_numero_mal_formado.kr:3:5: aviso: variável '2valor' declarada e nunca usada
+
+Compilação falhou: 2 erro(s) [léxicos: 2, sintáticos: 0, semânticos: 0], 1 aviso(s).
+[código de saída: 1]

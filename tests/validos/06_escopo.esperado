@@ -1,0 +1,7 @@
+x global = 10
+x no bloco = 99 (dentro do if)
+x global continua = 10
+i = 0, dobro = 0
+i = 1, dobro = 2
+i = 2, dobro = 4
+[código de saída: 0]

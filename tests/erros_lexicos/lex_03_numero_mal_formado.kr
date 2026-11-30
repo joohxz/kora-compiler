@@ -1,0 +1,4 @@
+# Erros léxicos: número mal formado e identificador começando com dígito
+let nota: double = 7.;
+let 2valor: int = 5;
+print(nota);

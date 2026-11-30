@@ -1,0 +1,14 @@
+a + b = 22
+a - b = 12
+a * b = 85
+a / b = 3   (divisão inteira)
+a % b = 2   (resto)
+a / 2.0 = 8.5   (int com double vira double)
+2 + 3 * 4 = 14
+(2 + 3) * 4 = 20
+-a + 1 = -16
+3 x R$ 19.9 = R$ 59.7
+Nome completo: Ana Silva
+Ativo? true | Inativo? false
+a depois de a = a + 1: 18
+[código de saída: 0]

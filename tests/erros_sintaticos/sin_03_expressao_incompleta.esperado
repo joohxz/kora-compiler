@@ -1,0 +1,4 @@
+tests/erros_sintaticos/sin_03_expressao_incompleta.kr:2:18: erro sintático: encontrado ';' (comando ou expressão incompleta)
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]

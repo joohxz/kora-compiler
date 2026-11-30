@@ -1,0 +1,4 @@
+# Erro semântico: a mesma variável declarada duas vezes no mesmo escopo
+let nome: string = "Ana";
+let nome: string = "Bia";
+print(nome);

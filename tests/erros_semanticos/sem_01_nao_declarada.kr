@@ -1,0 +1,4 @@
+# Erro semântico: variável usada sem ter sido declarada
+let total: int = 0;
+totl = total + 1;
+print(valor);

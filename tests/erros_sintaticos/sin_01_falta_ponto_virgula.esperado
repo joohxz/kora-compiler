@@ -1,0 +1,4 @@
+tests/erros_sintaticos/sin_01_falta_ponto_virgula.kr:3:1: erro sintático: encontrado print, mas era esperado ';'
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]

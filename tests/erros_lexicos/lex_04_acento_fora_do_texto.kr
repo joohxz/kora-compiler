@@ -1,0 +1,2 @@
+# Erro léxico: acentos só podem aparecer dentro de textos
+let média: double = 8.5;

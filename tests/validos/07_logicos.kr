@@ -1,0 +1,15 @@
+# Operadores relacionais e lógicos, com precedência
+let idade: int = 20;
+let tem_ingresso: bool = true;
+let vip: bool = false;
+
+print("idade >= 18: ", idade >= 18);
+print("idade == 20: ", idade == 20, " | idade != 20: ", idade != 20);
+print("pode entrar: ", idade >= 18 and tem_ingresso);
+print("area vip: ", vip or idade between 18 and 25);
+print("not vip and tem_ingresso: ", not vip and tem_ingresso);
+print("true or false and false: ", true or false and false, "  (and tem prioridade)");
+
+if idade >= 18 and (tem_ingresso or vip) {
+    print("Entrada liberada.");
+}

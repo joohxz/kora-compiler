@@ -1,0 +1,3 @@
+# Erro sintático: na Kora as chaves são obrigatórias no if
+let idade: int = 20;
+if idade >= 18 print("maior de idade");

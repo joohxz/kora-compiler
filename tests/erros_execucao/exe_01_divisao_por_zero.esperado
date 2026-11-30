@@ -1,0 +1,3 @@
+Divisor: 0
+tests/erros_execucao/exe_01_divisao_por_zero.kr:4: erro de execução: divisão por zero
+[código de saída: 2]

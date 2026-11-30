@@ -1,0 +1,7 @@
+# Erros semânticos de escopo (e um aviso de variável não usada)
+let aux: int = 0;
+for i in range(0, 3) {
+    let quadrado: int = i * i;
+}
+print(quadrado);
+print("O valor de i é {i}");

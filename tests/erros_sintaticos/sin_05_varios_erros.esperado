@@ -1,0 +1,6 @@
+tests/erros_sintaticos/sin_05_varios_erros.kr:4:14: erro sintático: encontrado ';' (comando ou expressão incompleta)
+tests/erros_sintaticos/sin_05_varios_erros.kr:5:8: erro sintático: encontrado '=', mas era esperado int ou double ou string ou bool
+tests/erros_sintaticos/sin_05_varios_erros.kr:6:9: erro sintático: encontrado identificador, mas era esperado ')' ou ','
+
+Compilação falhou: 3 erro(s) [léxicos: 0, sintáticos: 3, semânticos: 0], 0 aviso(s).
+[código de saída: 1]

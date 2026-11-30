@@ -1,0 +1,39 @@
+$ ./kc --ast exemplos/demo.kr
+
+ÁRVORE SINTÁTICA ABSTRATA (AST)
+PROGRAMA
+  DECLARACAO nome: string  (linha 2)
+    STRING "Turma"
+  DECLARACAO nota: double  (linha 3)
+    DOUBLE 8.5
+  DECLARACAO aprovado: bool  (linha 4)
+    OP >=
+      VAR nota
+      INT 7
+  IF  (linha 6)
+    condicao:
+      VAR aprovado
+    entao:
+      BLOCO
+        PRINT  (linha 7)
+          STRING "Parabéns, {nome}!"
+  FOR i in range  (linha 10)
+    INT 1
+    INT 4
+    BLOCO
+      DECLARACAO bonus: int  (linha 11)
+        OP *
+          VAR i
+          INT 2
+      PRINT  (linha 12)
+        STRING "Rodada "
+        VAR i
+        STRING ": bônus "
+        VAR bonus
+  REPEAT  (linha 15)
+    INT 2
+    BLOCO
+      PRINT  (linha 16)
+        STRING "Kora é fácil!"
+
+Análise concluída: nenhum erro encontrado, 0 aviso(s).

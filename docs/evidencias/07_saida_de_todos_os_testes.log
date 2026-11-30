@@ -1,0 +1,186 @@
+$ ./kc tests/validos/01_ola_mundo.kr
+Olá, mundo!
+Bem-vindo à linguagem Kora, versão 1.0.
+[código de saída: 0]
+
+$ ./kc tests/validos/02_tipos_e_expressoes.kr
+a + b = 22
+a - b = 12
+a * b = 85
+a / b = 3   (divisão inteira)
+a % b = 2   (resto)
+a / 2.0 = 8.5   (int com double vira double)
+2 + 3 * 4 = 14
+(2 + 3) * 4 = 20
+-a + 1 = -16
+3 x R$ 19.9 = R$ 59.7
+Nome completo: Ana Silva
+Ativo? true | Inativo? false
+a depois de a = a + 1: 18
+[código de saída: 0]
+
+$ ./kc tests/validos/03_condicional.kr < tests/validos/03_condicional.in
+Nome do aluno: Ana
+Nota (0 a 10): 6,5
+Ana: em recuperação (nota 6.5)
+[código de saída: 0]
+
+$ ./kc tests/validos/04_repeticao.kr
+Soma de 1 a 5 (while): 15
+Tabuada do 3 (for):
+  3 x 1 = 3
+  3 x 2 = 6
+  3 x 3 = 9
+  3 x 4 = 12
+  3 x 5 = 15
+Repetindo 3 vezes (repeat):
+  Kora é fácil!
+  Kora é fácil!
+  Kora é fácil!
+[código de saída: 0]
+
+$ ./kc tests/validos/05_fatorial.kr < tests/validos/05_fatorial.in
+Digite n: 6
+6! = 720
+[código de saída: 0]
+
+$ ./kc tests/validos/06_escopo.kr
+x global = 10
+x no bloco = 99 (dentro do if)
+x global continua = 10
+i = 0, dobro = 0
+i = 1, dobro = 2
+i = 2, dobro = 4
+[código de saída: 0]
+
+$ ./kc tests/validos/07_logicos.kr
+idade >= 18: true
+idade == 20: true | idade != 20: false
+pode entrar: true
+area vip: true
+not vip and tem_ingresso: true
+true or false and false: true  (and tem prioridade)
+Entrada liberada.
+[código de saída: 0]
+
+$ ./kc tests/validos/08_media_turma.kr < tests/validos/08_media_turma.in
+Quantos alunos? 4
+Nota do aluno 1: 8
+Nota do aluno 2: 6.5
+Nota do aluno 3: 9.5
+Nota do aluno 4: 7
+Média da turma: 7.75
+Maior nota: 9.5
+Turma aprovada!
+[código de saída: 0]
+
+$ ./kc tests/erros_lexicos/lex_01_caractere_invalido.kr
+tests/erros_lexicos/lex_01_caractere_invalido.kr:3:29: erro léxico: caractere inválido '@'
+tests/erros_lexicos/lex_01_caractere_invalido.kr:4:26: erro léxico: caractere inválido '$'
+
+Compilação falhou: 2 erro(s) [léxicos: 2, sintáticos: 0, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_lexicos/lex_02_texto_nao_fechado.kr
+tests/erros_lexicos/lex_02_texto_nao_fechado.kr:2:20: erro léxico: texto (string) não foi fechado com aspas
+tests/erros_lexicos/lex_02_texto_nao_fechado.kr:3:1: erro sintático: encontrado print, mas era esperado ';'
+
+Compilação falhou: 2 erro(s) [léxicos: 1, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_lexicos/lex_03_numero_mal_formado.kr
+tests/erros_lexicos/lex_03_numero_mal_formado.kr:2:20: erro léxico: número mal formado '7.' (faltam dígitos após o ponto)
+tests/erros_lexicos/lex_03_numero_mal_formado.kr:3:5: erro léxico: identificador inválido '2valor' (não pode começar com dígito)
+tests/erros_lexicos/lex_03_numero_mal_formado.kr:3:5: aviso: variável '2valor' declarada e nunca usada
+
+Compilação falhou: 2 erro(s) [léxicos: 2, sintáticos: 0, semânticos: 0], 1 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_lexicos/lex_04_acento_fora_do_texto.kr
+tests/erros_lexicos/lex_04_acento_fora_do_texto.kr:2:6: erro léxico: caractere inválido 'é' (acentos só são permitidos dentro de textos)
+tests/erros_lexicos/lex_04_acento_fora_do_texto.kr:2:8: erro sintático: encontrado identificador, mas era esperado ':'
+
+Compilação falhou: 2 erro(s) [léxicos: 1, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_sintaticos/sin_01_falta_ponto_virgula.kr
+tests/erros_sintaticos/sin_01_falta_ponto_virgula.kr:3:1: erro sintático: encontrado print, mas era esperado ';'
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_sintaticos/sin_02_chave_nao_fechada.kr
+tests/erros_sintaticos/sin_02_chave_nao_fechada.kr:4:23: erro sintático: encontrado fim do arquivo (verifique se todas as chaves '{' foram fechadas)
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_sintaticos/sin_03_expressao_incompleta.kr
+tests/erros_sintaticos/sin_03_expressao_incompleta.kr:2:18: erro sintático: encontrado ';' (comando ou expressão incompleta)
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_sintaticos/sin_04_if_sem_chaves.kr
+tests/erros_sintaticos/sin_04_if_sem_chaves.kr:3:16: erro sintático: encontrado print, mas era esperado or ou '{'
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_sintaticos/sin_05_varios_erros.kr
+tests/erros_sintaticos/sin_05_varios_erros.kr:4:14: erro sintático: encontrado ';' (comando ou expressão incompleta)
+tests/erros_sintaticos/sin_05_varios_erros.kr:5:8: erro sintático: encontrado '=', mas era esperado int ou double ou string ou bool
+tests/erros_sintaticos/sin_05_varios_erros.kr:6:9: erro sintático: encontrado identificador, mas era esperado ')' ou ','
+
+Compilação falhou: 3 erro(s) [léxicos: 0, sintáticos: 3, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_semanticos/sem_01_nao_declarada.kr
+tests/erros_semanticos/sem_01_nao_declarada.kr:3:1: erro semântico: variável 'totl' não declarada (use 'let totl: tipo' antes)
+tests/erros_semanticos/sem_01_nao_declarada.kr:4:7: erro semântico: variável 'valor' não declarada
+
+Compilação falhou: 2 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 2], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_semanticos/sem_02_declaracao_duplicada.kr
+tests/erros_semanticos/sem_02_declaracao_duplicada.kr:3:5: erro semântico: variável 'nome' já foi declarada neste escopo (linha 2)
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 1], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_semanticos/sem_03_tipos_incompativeis.kr
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:2:18: erro semântico: tipos incompatíveis: não é possível guardar string na variável 'idade' do tipo int
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:4:14: erro semântico: tipos incompatíveis: não é possível guardar double na variável 'n' do tipo int
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:5:25: erro semântico: operador '+' não pode ser aplicado a string e int
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:6:22: erro semântico: tipos incompatíveis: não é possível guardar int na variável 'ok' do tipo bool
+
+Compilação falhou: 4 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 4], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_semanticos/sem_04_condicao_nao_bool.kr
+tests/erros_semanticos/sem_04_condicao_nao_bool.kr:3:4: erro semântico: a condição do 'if' deve ser do tipo bool, mas é int
+tests/erros_semanticos/sem_04_condicao_nao_bool.kr:6:7: erro semântico: a condição do 'while' deve ser do tipo bool, mas é string
+tests/erros_semanticos/sem_04_condicao_nao_bool.kr:9:8: erro semântico: a quantidade de repetições do 'repeat' deve ser do tipo int, mas é double
+
+Compilação falhou: 3 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 3], 0 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_semanticos/sem_05_escopo.kr
+tests/erros_semanticos/sem_05_escopo.kr:4:9: aviso: variável 'quadrado' declarada e nunca usada
+tests/erros_semanticos/sem_05_escopo.kr:6:7: erro semântico: variável 'quadrado' não declarada
+tests/erros_semanticos/sem_05_escopo.kr:7:7: erro semântico: variável 'i' não declarada (usada dentro do texto)
+tests/erros_semanticos/sem_05_escopo.kr:2:5: aviso: variável 'aux' declarada e nunca usada
+
+Compilação falhou: 2 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 2], 2 aviso(s).
+[código de saída: 1]
+
+$ ./kc tests/erros_execucao/exe_01_divisao_por_zero.kr < tests/erros_execucao/exe_01_divisao_por_zero.in
+Divisor: 0
+tests/erros_execucao/exe_01_divisao_por_zero.kr:4: erro de execução: divisão por zero
+[código de saída: 2]
+
+$ ./kc tests/erros_execucao/exe_02_entrada_invalida.kr < tests/erros_execucao/exe_02_entrada_invalida.in
+Idade: vinte
+tests/erros_execucao/exe_02_entrada_invalida.kr:2: erro de execução: entrada inválida: 'vinte' não é um número inteiro
+[código de saída: 2]
+

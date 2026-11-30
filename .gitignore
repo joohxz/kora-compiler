@@ -1,0 +1,4 @@
+build/
+kc
+tests/resultado_testes.log
+*.o

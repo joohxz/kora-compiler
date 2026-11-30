@@ -1,0 +1,5 @@
+tests/erros_lexicos/lex_01_caractere_invalido.kr:3:29: erro léxico: caractere inválido '@'
+tests/erros_lexicos/lex_01_caractere_invalido.kr:4:26: erro léxico: caractere inválido '$'
+
+Compilação falhou: 2 erro(s) [léxicos: 2, sintáticos: 0, semânticos: 0], 0 aviso(s).
+[código de saída: 1]

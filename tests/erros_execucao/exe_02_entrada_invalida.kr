@@ -1,0 +1,3 @@
+# Erro de execução: valor digitado não corresponde ao tipo da variável
+let idade: int = input("Idade: ");
+print("Idade: ", idade);

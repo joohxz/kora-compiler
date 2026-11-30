@@ -1,0 +1,8 @@
+idade >= 18: true
+idade == 20: true | idade != 20: false
+pode entrar: true
+area vip: true
+not vip and tem_ingresso: true
+true or false and false: true  (and tem prioridade)
+Entrada liberada.
+[código de saída: 0]

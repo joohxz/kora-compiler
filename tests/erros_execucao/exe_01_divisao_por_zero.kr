@@ -1,0 +1,4 @@
+# Erro de execução: divisão por zero (só aparece com o valor real digitado)
+let a: int = 10;
+let b: int = input("Divisor: ");
+print("Resultado: ", a / b);

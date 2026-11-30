@@ -1,0 +1,5 @@
+tests/erros_lexicos/lex_02_texto_nao_fechado.kr:2:20: erro léxico: texto (string) não foi fechado com aspas
+tests/erros_lexicos/lex_02_texto_nao_fechado.kr:3:1: erro sintático: encontrado print, mas era esperado ';'
+
+Compilação falhou: 2 erro(s) [léxicos: 1, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]

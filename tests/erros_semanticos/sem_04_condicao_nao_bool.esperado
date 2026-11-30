@@ -1,0 +1,6 @@
+tests/erros_semanticos/sem_04_condicao_nao_bool.kr:3:4: erro semântico: a condição do 'if' deve ser do tipo bool, mas é int
+tests/erros_semanticos/sem_04_condicao_nao_bool.kr:6:7: erro semântico: a condição do 'while' deve ser do tipo bool, mas é string
+tests/erros_semanticos/sem_04_condicao_nao_bool.kr:9:8: erro semântico: a quantidade de repetições do 'repeat' deve ser do tipo int, mas é double
+
+Compilação falhou: 3 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 3], 0 aviso(s).
+[código de saída: 1]

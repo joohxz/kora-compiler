@@ -1,0 +1,32 @@
+$ make test
+== validos ==
+  OK       01_ola_mundo.kr
+  OK       02_tipos_e_expressoes.kr
+  OK       03_condicional.kr
+  OK       04_repeticao.kr
+  OK       05_fatorial.kr
+  OK       06_escopo.kr
+  OK       07_logicos.kr
+  OK       08_media_turma.kr
+== erros_lexicos ==
+  OK       lex_01_caractere_invalido.kr
+  OK       lex_02_texto_nao_fechado.kr
+  OK       lex_03_numero_mal_formado.kr
+  OK       lex_04_acento_fora_do_texto.kr
+== erros_sintaticos ==
+  OK       sin_01_falta_ponto_virgula.kr
+  OK       sin_02_chave_nao_fechada.kr
+  OK       sin_03_expressao_incompleta.kr
+  OK       sin_04_if_sem_chaves.kr
+  OK       sin_05_varios_erros.kr
+== erros_semanticos ==
+  OK       sem_01_nao_declarada.kr
+  OK       sem_02_declaracao_duplicada.kr
+  OK       sem_03_tipos_incompativeis.kr
+  OK       sem_04_condicao_nao_bool.kr
+  OK       sem_05_escopo.kr
+== erros_execucao ==
+  OK       exe_01_divisao_por_zero.kr
+  OK       exe_02_entrada_invalida.kr
+
+Resultado: 24 teste(s) OK, 0 falha(s).  (log completo em tests/resultado_testes.log)

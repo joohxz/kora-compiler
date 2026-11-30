@@ -1,0 +1,11 @@
+# Erros semânticos: condições precisam ser bool, repeat precisa de int
+let x: int = 5;
+if x {
+    print("x");
+}
+while "sim" {
+    print("loop");
+}
+repeat 2.5 {
+    print("meio");
+}

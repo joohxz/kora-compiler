@@ -1,0 +1,3 @@
+Idade: vinte
+tests/erros_execucao/exe_02_entrada_invalida.kr:2: erro de execução: entrada inválida: 'vinte' não é um número inteiro
+[código de saída: 2]

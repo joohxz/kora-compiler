@@ -1,0 +1,5 @@
+tests/erros_semanticos/sem_01_nao_declarada.kr:3:1: erro semântico: variável 'totl' não declarada (use 'let totl: tipo' antes)
+tests/erros_semanticos/sem_01_nao_declarada.kr:4:7: erro semântico: variável 'valor' não declarada
+
+Compilação falhou: 2 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 2], 0 aviso(s).
+[código de saída: 1]

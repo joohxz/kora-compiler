@@ -1,0 +1,5 @@
+tests/erros_lexicos/lex_04_acento_fora_do_texto.kr:2:6: erro léxico: caractere inválido 'é' (acentos só são permitidos dentro de textos)
+tests/erros_lexicos/lex_04_acento_fora_do_texto.kr:2:8: erro sintático: encontrado identificador, mas era esperado ':'
+
+Compilação falhou: 2 erro(s) [léxicos: 1, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]

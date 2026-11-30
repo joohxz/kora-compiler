@@ -1,0 +1,7 @@
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:2:18: erro semântico: tipos incompatíveis: não é possível guardar string na variável 'idade' do tipo int
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:4:14: erro semântico: tipos incompatíveis: não é possível guardar double na variável 'n' do tipo int
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:5:25: erro semântico: operador '+' não pode ser aplicado a string e int
+tests/erros_semanticos/sem_03_tipos_incompativeis.kr:6:22: erro semântico: tipos incompatíveis: não é possível guardar int na variável 'ok' do tipo bool
+
+Compilação falhou: 4 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 4], 0 aviso(s).
+[código de saída: 1]

@@ -1,0 +1,17 @@
+# Demonstração da linguagem Kora
+let nome: string = "Turma";
+let nota: double = 8.5;
+let aprovado: bool = nota >= 7;
+
+if aprovado {
+    print("Parabéns, {nome}!");
+}
+
+for i in range(1, 4) {
+    let bonus: int = i * 2;
+    print("Rodada ", i, ": bônus ", bonus);
+}
+
+repeat 2 {
+    print("Kora é fácil!");
+}

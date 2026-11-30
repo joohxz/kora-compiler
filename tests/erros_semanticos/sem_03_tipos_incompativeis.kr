@@ -1,0 +1,7 @@
+# Erros semânticos: tipos incompatíveis
+let idade: int = "vinte";
+let media: double = 7.5;
+let n: int = media;          # double -> int não é permitido
+let texto: string = "a" + 1;
+let ok: bool = idade + 1;
+print(idade, media, n, texto, ok);

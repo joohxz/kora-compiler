@@ -1,0 +1,27 @@
+// Tipos básicos, atribuição e expressões aritméticas
+let a: int = 17;
+let b: int = 5;
+let preco: double = 19.90;
+let ativo: bool = true;
+let nome: string = "Ana";
+let sobrenome: string = "Silva";
+
+print("a + b = ", a + b);
+print("a - b = ", a - b);
+print("a * b = ", a * b);
+print("a / b = ", a / b, "   (divisão inteira)");
+print("a % b = ", a % b, "   (resto)");
+print("a / 2.0 = ", a / 2.0, "   (int com double vira double)");
+print("2 + 3 * 4 = ", 2 + 3 * 4);
+print("(2 + 3) * 4 = ", (2 + 3) * 4);
+print("-a + 1 = ", -a + 1);
+
+let total: double = preco * 3;      # int -> double é permitido
+print("3 x R$ ", preco, " = R$ ", total);
+
+let completo: string = nome + " " + sobrenome;
+print("Nome completo: ", completo);
+print("Ativo? ", ativo, " | Inativo? ", not ativo);
+
+a = a + 1;
+print("a depois de a = a + 1: ", a);

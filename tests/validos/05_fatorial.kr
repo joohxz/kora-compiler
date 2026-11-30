@@ -1,0 +1,12 @@
+# Calcula o fatorial de um número lido do teclado
+let n: int = input("Digite n: ");
+let fat: int = 1;
+
+if n < 0 {
+    print("Não existe fatorial de número negativo.");
+} else {
+    for i in range(1, n + 1) {
+        fat = fat * i;
+    }
+    print(n, "! = ", fat);
+}

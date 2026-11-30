@@ -1,0 +1,77 @@
+$ ./kc --tokens exemplos/demo.kr
+POSIÇÃO  TOKEN            LEXEMA / VALOR
+-------- ---------------- ------------------------
+2:1      LET              
+2:5      IDENTIFICADOR    nome
+2:9      DOIS_PONTOS      
+2:11     TIPO_STRING      
+2:18     ATRIBUI          
+2:20     TEXTO            "Turma"
+2:27     PONTO_VIRGULA    
+3:1      LET              
+3:5      IDENTIFICADOR    nota
+3:9      DOIS_PONTOS      
+3:11     TIPO_DOUBLE      
+3:18     ATRIBUI          
+3:20     NUM_DECIMAL      8.5
+3:23     PONTO_VIRGULA    
+4:1      LET              
+4:5      IDENTIFICADOR    aprovado
+4:13     DOIS_PONTOS      
+4:15     TIPO_BOOL        
+4:20     ATRIBUI          
+4:22     IDENTIFICADOR    nota
+4:27     MAIOR_IGUAL      
+4:30     NUM_INTEIRO      7
+4:31     PONTO_VIRGULA    
+6:1      IF               
+6:4      IDENTIFICADOR    aprovado
+6:13     ABRE_CHAVE       
+7:5      PRINT            
+7:10     ABRE_PAR         
+7:11     TEXTO            "Parabéns, {nome}!"
+7:31     FECHA_PAR        
+7:32     PONTO_VIRGULA    
+8:1      FECHA_CHAVE      
+10:1     FOR              
+10:5     IDENTIFICADOR    i
+10:7     IN               
+10:10    RANGE            
+10:15    ABRE_PAR         
+10:16    NUM_INTEIRO      1
+10:17    VIRGULA          
+10:19    NUM_INTEIRO      4
+10:20    FECHA_PAR        
+10:22    ABRE_CHAVE       
+11:5     LET              
+11:9     IDENTIFICADOR    bonus
+11:14    DOIS_PONTOS      
+11:16    TIPO_INT         
+11:20    ATRIBUI          
+11:22    IDENTIFICADOR    i
+11:24    VEZES            
+11:26    NUM_INTEIRO      2
+11:27    PONTO_VIRGULA    
+12:5     PRINT            
+12:10    ABRE_PAR         
+12:11    TEXTO            "Rodada "
+12:20    VIRGULA          
+12:22    IDENTIFICADOR    i
+12:23    VIRGULA          
+12:25    TEXTO            ": bônus "
+12:36    VIRGULA          
+12:38    IDENTIFICADOR    bonus
+12:43    FECHA_PAR        
+12:44    PONTO_VIRGULA    
+13:1     FECHA_CHAVE      
+15:1     REPEAT           
+15:8     NUM_INTEIRO      2
+15:10    ABRE_CHAVE       
+16:5     PRINT            
+16:10    ABRE_PAR         
+16:11    TEXTO            "Kora é fácil!"
+16:28    FECHA_PAR        
+16:29    PONTO_VIRGULA    
+17:1     FECHA_CHAVE      
+
+Total: 72 token(s), 0 erro(s) léxico(s).

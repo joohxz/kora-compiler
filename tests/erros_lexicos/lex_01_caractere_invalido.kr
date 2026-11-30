@@ -1,0 +1,4 @@
+# Erro léxico: caracteres que não pertencem à linguagem
+let preco: int = 10;
+let total: int = preco * 2; @
+print("Total: ", total); $

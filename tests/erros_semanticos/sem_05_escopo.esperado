@@ -1,0 +1,7 @@
+tests/erros_semanticos/sem_05_escopo.kr:4:9: aviso: variável 'quadrado' declarada e nunca usada
+tests/erros_semanticos/sem_05_escopo.kr:6:7: erro semântico: variável 'quadrado' não declarada
+tests/erros_semanticos/sem_05_escopo.kr:7:7: erro semântico: variável 'i' não declarada (usada dentro do texto)
+tests/erros_semanticos/sem_05_escopo.kr:2:5: aviso: variável 'aux' declarada e nunca usada
+
+Compilação falhou: 2 erro(s) [léxicos: 0, sintáticos: 0, semânticos: 2], 2 aviso(s).
+[código de saída: 1]

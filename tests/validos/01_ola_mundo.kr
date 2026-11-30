@@ -1,0 +1,6 @@
+# Primeiro programa em Kora: saída simples e texto com variável
+let nome: string = "Kora";
+let versao: double = 1.0;
+
+print("Olá, mundo!");
+print("Bem-vindo à linguagem {nome}, versão {versao}.");

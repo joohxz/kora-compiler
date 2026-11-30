@@ -1,0 +1,15 @@
+# if / else if / else e o operador between
+let nome: string = input("Nome do aluno: ");
+let nota: double = input("Nota (0 a 10): ");
+
+if nota between 0 and 10 {
+    if nota >= 7 {
+        print("{nome}: aprovado com nota {nota}");
+    } else if nota between 5 and 6.9 {
+        print("{nome}: em recuperação (nota {nota})");
+    } else {
+        print("{nome}: reprovado (nota {nota})");
+    }
+} else {
+    print("Nota inválida: ", nota);
+}

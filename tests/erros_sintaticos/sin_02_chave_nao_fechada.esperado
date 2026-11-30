@@ -1,0 +1,4 @@
+tests/erros_sintaticos/sin_02_chave_nao_fechada.kr:4:23: erro sintático: encontrado fim do arquivo (verifique se todas as chaves '{' foram fechadas)
+
+Compilação falhou: 1 erro(s) [léxicos: 0, sintáticos: 1, semânticos: 0], 0 aviso(s).
+[código de saída: 1]
